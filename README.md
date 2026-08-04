@@ -28,15 +28,6 @@ mission: |
   Building enterprise-grade banking systems that process
   cross-border payments, enforce compliance, and don't break at 3 AM.
 
-currently_working_on:
-  - SWIFT MT → MX ISO 20022 (CBPR+) migration
-  - Real-time Sanction Screening via AMLS
-  - Payments Manager & Trade Finance modules
-
-fun_facts:
-  - I mass_assign(payments) in production and sleep fine
-  - Turned raw EV telemetry into a dashboard before it was cool
-  - Built an AI culinary assistant because even food needs APIs
 ```
 
 ---
@@ -91,53 +82,6 @@ fun_facts:
 ![MCP](https://img.shields.io/badge/MCP_Workflows-58a6ff?style=for-the-badge&logo=data:image/svg+xml;base64,&logoColor=white)
 
 </div>
-
----
-
-<!-- WHAT I BUILD -->
-## `> grep -r "impact" ~/work/`
-
-<table>
-<tr>
-<td width="50%">
-
-### 🏦 Banking & Payments
-- **SWIFT MT→MX ISO 20022** migration for cross-border payments
-- Real-time **Sanction Screening** via AMLS integration
-- Enterprise **Payments Manager** & **Trade Finance** modules
-- **CEAM Attestation** & risk monitoring at enterprise scale
-
-</td>
-<td width="50%">
-
-### ⚡ Performance & Security
-- **40% faster** app responsiveness via async processing
-- **12-Factor App** compliance for cloud-native readiness
-- **JWT + RBAC** hardened auth with 85%+ test coverage
-- **2x delivery speed** with CI/CD on Jenkins & OpenShift
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🤖 AI-Powered Solutions
-- **Kilo Farms** — B2C agritech with LLM APIs + MCP workflows
-- AI culinary assistant & automated customer support
-- **CNN-based** defect identification with TensorFlow & SageMaker
-
-</td>
-<td width="50%">
-
-### 🚀 Cloud & Serverless
-- **Serverless EV dashboard** on AWS (Next.js + Lambda)
-- Vehicle telemetry → insights data pipeline
-- DynamoDB + API Gateway + Lambda architecture
-- Multi-cloud experience across **AWS** & **Azure**
-
-</td>
-</tr>
-</table>
 
 ---
 
